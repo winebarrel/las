@@ -8,7 +8,7 @@ require (
 	github.com/alecthomas/kong v1.17.0
 	github.com/aws/aws-sdk-go-v2 v1.51.0
 	github.com/aws/aws-sdk-go-v2/config v1.34.1
-	github.com/aws/aws-sdk-go-v2/service/sesv2 v1.82.1
+	github.com/aws/aws-sdk-go-v2/service/sesv2 v1.83.0
 )
 
 require (
